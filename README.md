@@ -6,9 +6,9 @@
 
 
 
-\* \*\*Website \& Privacy Policy:\*\* \[iamraft.eu](https://iamraft.eu)
+\* \*\*Website \& Privacy Policy:\*\* \[poodleprivacy.iamraft.eu](https://poodleprivacy.iamraft.eu)
 
-\* \*\*Latest Downloads:\*\* \[GitHub Releases](https://github.com)
+\* \*\*Latest Downloads:\*\* \[GitHub Releases](https://github.com/raftbacsi-design/Poodle-Brome/releases/tag/v1.0.0)
 
 
 
@@ -44,7 +44,7 @@
 
 
 
-Download the latest installers directly from the \[\*\*Releases\*\*](https://github.com) page:
+Download the latest installers directly from the \[\*\*Releases\*\*](https://github.com/raftbacsi-design/Poodle-Brome/releases/tag/v1.0.0) page:
 
 
 
