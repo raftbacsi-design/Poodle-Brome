@@ -118,7 +118,7 @@ bash android/build.sh
 
 
 
-Poodle Brome operates \*\*zero external telemetry or analytics servers\*\*. All settings, bookmarks, and optional authentication tokens remain strictly on your local device. Read the full \[Privacy Policy](https://iamraft.eu) for more details.
+Poodle Brome operates \*\*zero external telemetry or analytics servers\*\*. All settings, bookmarks, and optional authentication tokens remain strictly on your local device. Read the full \[Privacy Policy](https://poodleprivacy.iamraft.eu) for more details.
 
 
 
